@@ -15,41 +15,8 @@
 
 </details>
 
-## Main Stack
-
-### Full-stack
-
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js)
-
-### Backend
-
-![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=flat-square&logo=nestjs)
-![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express)
-![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django)
-![Django REST Framework](https://img.shields.io/badge/-Django%20REST%20Framework-092E20?style=flat-square&logo=django)
-
-### Frontend
-
-![React](https://img.shields.io/badge/-react-61DAFB?style=flat-square&logo=react&logoColor=ffffff)
-![MUI](https://img.shields.io/badge/-MUI-007FFF?style=flat-square&logo=mui&logoColor=ffffff)
-
-### Database
-
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=ffffff)
-
-### Language
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=ffffff)
-![TypeScript](https://img.shields.io/badge/-TypeScript-05122A?style=flat-square&logo=typescript)
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat-square&logo=javascript&logoColor=F7DF1E)
-
-## Sub Stack
-
-### Backend
-
-![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=ffffff)
-
-## Algorithm
-
 [![Solved.ac 2chanhaeng 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=2chanhaeng)](https://solved.ac/2chanhaeng)
+
+<a href="https://github.com/devxb/gitanimals">
+  <img src="https://render.gitanimals.org/farms/2chanhaeng"/>
+</a>

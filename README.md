@@ -1,5 +1,7 @@
 # 2chanhaeng
 
+[![@2chanhaeng's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=2chanhaeng&theme=0)](https://git-wrapped.com/2026/2chanhaeng)
+
 ![2chanhaeng's GitHub stats](https://github-readme-stats.vercel.app/api?username=2chanhaeng&show_icons=true&bg_color=45,1B98D1,9BDBF5&title_color=fff&text_color=fff&boborder_color=1B98D1&locale=kr)
 
 [![2chanhaeng's Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=2chanhaeng&size_weight=0&count_weight=1&langs_count=8&layout=donut&bg_color=45,1B98D1,9BDBF5&title_color=fff&text_color=fff&boborder_color=1B98D1&locale=kr)](https://github.com/2chanhaeng/github-readme-stats)
